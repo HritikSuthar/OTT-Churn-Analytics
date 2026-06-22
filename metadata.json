@@ -1,0 +1,6 @@
+{
+  "name": "OTT Churn Analytics Platform",
+  "description": "A high-fidelity dashboard for OTT platforms tracking user behavior, reasons for churn, and active AI model training/predictions using Logistic Regression, SVM, and Gradient Boosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
